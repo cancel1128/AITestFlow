@@ -1,0 +1,30 @@
+# 敏感配置（含 API Key）
+.env
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 本地数据
+workflow.db
+logs/
+result/
+logs_temp.json
+
+# Python
+*.egg-info/
+dist/
+build/

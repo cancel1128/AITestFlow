@@ -1,0 +1,28 @@
+[project]
+name = "aitestcraft"
+version = "0.1.0"
+description = "基于AI的测试用例生成和管理系统"
+requires-python = ">=3.11"
+dependencies = [
+    "agent-framework==1.0.0rc5",
+    "fastapi>=0.133.0",
+    "uvicorn>=0.32.0",
+    "pydantic>=2.9.0",
+    "jsonschema>=4.23.0",
+    "python-dotenv>=1.0.0",
+    "PyMuPDF>=1.24.0",
+    "openai>=1.0.0",
+    "requests>=2.31.0",
+    "markdown-it-py>=3.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "pytest-mock>=3.15.1",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
